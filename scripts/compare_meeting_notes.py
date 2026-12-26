@@ -12,6 +12,17 @@ DATA_PATH = Path(__file__).resolve().parent.parent / "data" / "pricing-2026-12.j
 
 def compute_year1_cost(plan: dict, seats: int, billing: str, partner_offer: bool) -> dict:
     rate = plan["annual_usd"] if billing == "annual" else plan["monthly_usd"]
+    max_seats = plan.get("max_seats")
+    if max_seats is not None and seats > max_seats:
+        return {
+            "vendor": plan["vendor"],
+            "plan": plan["plan"],
+            "effective_seats": seats,
+            "rate": None,
+            "monthly_total": None,
+            "year1_total": None,
+            "note": f"Capped at {max_seats} members (higher tier required)",
+        }
     effective_seats = max(seats, plan["min_seats"])
     if rate is None:
         return {
@@ -21,7 +32,7 @@ def compute_year1_cost(plan: dict, seats: int, billing: str, partner_offer: bool
             "rate": None,
             "monthly_total": None,
             "year1_total": None,
-            "note": "No public rate shown for this billing toggle",
+            "note": "No public rate shown for this billing toggle / custom quote",
         }
     paid_months = 11 if (partner_offer and plan.get("partner_first_month_free")) else 12
     monthly_total = rate * effective_seats
