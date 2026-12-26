@@ -1,0 +1,12 @@
+vendor,plan,monthly_usd,annual_usd,min_seats,capture_mode,video_replay,mcp_api,hipaa_baa,partner_first_month_free,verified_date,source_url
+Granola,Basic,0.00,0.00,1,Bot-free (device audio),false,false,false,false,2026-12-21,https://www.granola.ai/pricing
+Granola,Business,14.00,14.00,1,Bot-free (device audio),false,true,false,true,2026-12-21,https://www.granola.ai/pricing
+Granola,Enterprise,,35.00,50,Bot-free (device audio),false,true,false,false,2026-12-21,https://www.granola.ai/pricing
+Fireflies.ai,Free,0.00,0.00,1,Bot / upload / desktop,false,true,false,false,2026-12-21,https://fireflies.ai/pricing
+Fireflies.ai,Pro,18.00,10.00,1,Bot / video recording,true,true,false,false,2026-12-21,https://fireflies.ai/pricing
+Fireflies.ai,Business,29.00,19.00,1,Bot / video recording,true,true,false,false,2026-12-21,https://fireflies.ai/pricing
+Fireflies.ai,Enterprise,,39.00,1,Bot / video recording,true,true,true,false,2026-12-21,https://fireflies.ai/pricing
+Fathom,Free,0.00,0.00,1,Bot or bot-free beta,true,false,false,false,2026-12-21,https://www.fathom.ai/pricing
+Fathom,Team,,15.00,2,Bot or bot-free beta,true,true,true,false,2026-12-21,https://www.fathom.ai/pricing
+Fathom,Business,,25.00,2,Bot or bot-free beta,true,true,true,false,2026-12-21,https://www.fathom.ai/pricing
+Fathom,Enterprise,,35.00,2,Bot or bot-free beta,true,true,true,false,2026-12-21,https://www.fathom.ai/pricing
