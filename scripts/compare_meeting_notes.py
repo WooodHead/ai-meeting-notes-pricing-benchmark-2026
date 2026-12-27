@@ -21,7 +21,7 @@ def compute_year1_cost(plan: dict, seats: int, billing: str, partner_offer: bool
             "rate": None,
             "monthly_total": None,
             "year1_total": None,
-            "note": f"Capped at {max_seats} members (higher tier required)",
+            "note": f"Capped at {max_seats} member(s) (higher tier required)",
         }
     effective_seats = max(seats, plan["min_seats"])
     if rate is None:

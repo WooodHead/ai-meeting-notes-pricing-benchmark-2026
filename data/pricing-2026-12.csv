@@ -18,3 +18,11 @@ Krisp,Free,0.00,0.00,1,,Desktop / noise cancel + bot,true,false,false,false,2026
 Krisp,Core,16.00,8.00,1,,Desktop / noise cancel + bot,true,true,false,false,2026-12-26,https://krisp.ai/pricing/
 Krisp,Advanced,30.00,15.00,1,,Desktop / noise cancel + bot,true,true,false,false,2026-12-26,https://krisp.ai/pricing/
 Krisp,Enterprise,,,100,,Desktop / noise cancel + bot,true,true,true,false,2026-12-26,https://krisp.ai/pricing/
+Read AI,Free,0.00,0.00,1,,Meeting bot / desktop app,false,true,false,false,2026-12-27,https://www.read.ai/pricing
+Read AI,Pro,19.75,15.00,1,,Meeting bot / desktop app,false,true,false,false,2026-12-27,https://www.read.ai/pricing
+Read AI,Enterprise,29.75,22.50,1,,Meeting bot / desktop app,true,true,false,false,2026-12-27,https://www.read.ai/pricing
+Read AI,Enterprise+,39.75,29.75,5,,Meeting bot / desktop app,true,true,true,false,2026-12-27,https://www.read.ai/pricing
+Notta,Free,0.00,0.00,1,1,Meeting bot / web extension,false,false,false,false,2026-12-27,https://www.notta.ai/en/pricing
+Notta,Pro,13.49,8.17,1,1,Meeting bot / web extension,false,false,false,false,2026-12-27,https://www.notta.ai/en/pricing
+Notta,Business,27.99,16.67,1,50,Meeting bot / web extension,true,false,false,false,2026-12-27,https://www.notta.ai/en/pricing
+Notta,Enterprise,,,51,,Meeting bot / web extension,true,false,false,false,2026-12-27,https://www.notta.ai/en/pricing

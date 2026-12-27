@@ -1,8 +1,8 @@
 # AI Meeting Notes Pricing Benchmark (December 2026)
 
-Public, reproducible pricing dataset (19 verified plans) and zero-dependency Python calculator comparing **Granola**, **Fireflies.ai**, **Fathom**, **Otter.ai**, and **Krisp** across team sizes, billing cycles, workspace caps, capture modes, MCP/API access, and HIPAA/BAA tiers.
+Public, reproducible pricing dataset (27 verified plans) and zero-dependency Python calculator comparing **Granola**, **Fireflies.ai**, **Fathom**, **Otter.ai**, **Krisp**, **Read AI**, and **Notta** across team sizes, billing cycles, workspace caps, capture modes, MCP/API access, and HIPAA/BAA tiers.
 
-> **Disclosure:** Some links in this README are partner links. If you sign up through them, WindSeed may earn a referral fee or commission at no extra cost to you. Granola, Fireflies.ai, and Fathom were verified on official pricing pages on **2026-12-21**; Otter.ai and Krisp were verified on **2026-12-26**.
+> **Disclosure:** Some links in this README are partner links. If you sign up through them, WindSeed may earn a referral fee or commission at no extra cost to you. Granola, Fireflies.ai, and Fathom were verified on official pricing pages on **2026-12-21**; Otter.ai and Krisp on **2026-12-26**; Read AI and Notta on **2026-12-27**.
 
 ## Verified Pricing Snapshot (December 2026)
 
@@ -27,13 +27,21 @@ Public, reproducible pricing dataset (19 verified plans) and zero-dependency Pyt
 | **Krisp** | Core | `$16` | **`$8`** | Unlimited | Desktop / noise cancel + bot | Yes | Yes | No |
 | **Krisp** | Advanced | `$30` | `$15` | Unlimited | Desktop / noise cancel + bot | Yes | Yes | No |
 | **Krisp** | Enterprise | Custom | Custom | 100+ (BAA) | Desktop / noise cancel + bot | Yes | Yes | **100+ seats** |
+| **Read AI** | Free | `$0` | `$0` | 1+ | Meeting bot / desktop app | No | Yes | No |
+| **Read AI** | Pro | `$19.75` | `$15.00` | 1+ | Meeting bot / desktop app | No | Yes | No |
+| **Read AI** | Enterprise | `$29.75` | `$22.50` | 1+ | Meeting bot / desktop app | Yes | Yes | No |
+| **Read AI** | Enterprise+ | `$39.75` | `$29.75` | **Min 5** | Meeting bot / desktop app | Yes | Yes | **Yes** |
+| **Notta** | Free | `$0` | `$0` | **1 seat** (3-min cap) | Meeting bot / web ext | No | No | No |
+| **Notta** | Pro | `$13.49` | **`$8.17`** | **1 seat** | Meeting bot / web ext | No | No | No |
+| **Notta** | Business | `$27.99` | `$16.67` | **1–50** | Meeting bot / web ext | Yes | No | No |
+| **Notta** | Enterprise | Custom | Custom | **51+** | Meeting bot / web ext | Yes | No | No |
 
-*Note:* Otter.ai showed a seasonal `"2027 Head Start Sale: 40% off Pro annual and Business annual"` banner on 2026-12-26; list rates are shown above. Confirm live promos, taxes, and recording consent laws directly at checkout.
+*Note:* Otter.ai showed a seasonal `"2027 Head Start Sale: 40% off Pro annual and Business annual"` banner on 2026-12-26; Notta showed `"40% OFF"` promo badges on 2026-12-27 plus paid add-ons (Monolingual `$6` ann / `$10` mo, Bilingual `$9` ann / `$15` mo, Notta Brain Pro `$93.59/yr` / `$12.99/mo`). List rates are shown above. Confirm live promos, taxes, and recording consent laws directly at checkout.
 
 ## Worked 10-Seat Year-1 Totals (List Rates)
 
-- **Monthly billing (10 seats):** **Granola Business** `$1,540` yr 1 w/ 1st mo free (`$140/mo`), Krisp Core `$1,920/yr` (`$160/mo`), Fireflies Pro `$2,160/yr` (`$180/mo`), **Otter.ai Business** `$3,600/yr` (`$300/mo` — *Pro caps at 5 members!*).
-- **Annual billing (10 seats):** **Krisp Core** `$960/yr` (`$80/mo`), Fireflies Pro `$1,200/yr` (`$100/mo`), Granola Business `$1,540` yr 1 w/ 1st mo free (`$1,680` list), Fathom Team `$1,800/yr`, Krisp Advanced `$1,800/yr`, Otter.ai Business `$2,398.80/yr`.
+- **Monthly billing (10 seats):** **Granola Business** `$1,540` yr 1 w/ 1st mo free (`$140/mo`), Krisp Core `$1,920/yr` (`$160/mo`), Fireflies Pro `$2,160/yr` (`$180/mo`), Read AI Pro `$2,370/yr` (`$197.50/mo`), Notta Business `$3,358.80/yr` (`$279.90/mo` — *Pro caps at 1 seat!*), **Otter.ai Business** `$3,600/yr` (`$300/mo` — *Pro caps at 5 members!*).
+- **Annual billing (10 seats):** **Krisp Core** `$960/yr` (`$80/mo`), Fireflies Pro `$1,200/yr` (`$100/mo`), Granola Business `$1,540` yr 1 w/ 1st mo free (`$1,680` list), Fathom Team `$1,800/yr`, Krisp Advanced `$1,800/yr`, Read AI Pro `$1,800/yr`, Notta Business `$1,999.90/yr`, Otter.ai Business `$2,398.80/yr`.
 
 ## Quickstart CLI
 
@@ -50,9 +58,10 @@ python3 scripts/compare_meeting_notes.py --seats 5 --need-hipaa
 
 *Disclosure: Partner links below may earn WindSeed a commission or referral fee at no extra cost to you.*
 
-- **Interactive web calculator (all 5 tools):** [Meeting Notes Cost Calculator](https://scrapemath.windseed.app/meeting-math)
+- **Interactive web calculator (all 7 tools):** [Meeting Notes Cost Calculator](https://scrapemath.windseed.app/meeting-math)
 - **Granola vs Fireflies.ai vs Fathom (2026):** [Full Guide](https://windseed.app/blog/granola-vs-fireflies-fathom-2026-ai-meeting-notes-pricing)
 - **Granola vs Otter.ai vs Krisp (2026):** [Full Guide](https://windseed.app/blog/granola-vs-otter-krisp-2026-ai-meeting-notes-pricing)
+- **Granola vs Read AI vs Notta (2026):** [Full Guide](https://windseed.app/blog/granola-vs-read-ai-notta-2026-ai-meeting-notes-pricing)
 - **Program terms overview:** [Granola Partner Program on AffLedger](https://affledger.windseed.app/programs/granola)
 - **Granola offer (100% off first month, partner link):** [Try Granola Business](https://windseed.app/go/granola?from=gh-meeting-bench&surface=github&placement=readme)
 
@@ -63,6 +72,8 @@ python3 scripts/compare_meeting_notes.py --seats 5 --need-hipaa
 - [Fathom Official Pricing](https://www.fathom.ai/pricing) — verified 2026-12-21
 - [Otter.ai Official Pricing](https://otter.ai/pricing) — verified 2026-12-26
 - [Krisp Official Pricing](https://krisp.ai/pricing/) — verified 2026-12-26
+- [Read AI Official Pricing](https://www.read.ai/pricing) — verified 2026-12-27
+- [Notta Official Pricing](https://www.notta.ai/en/pricing) — verified 2026-12-27
 
 Always confirm current pricing, billing cycles, taxes, formal BAA terms, and local one-party or two-party recording consent rules directly with each vendor before purchasing or recording calls.
 
