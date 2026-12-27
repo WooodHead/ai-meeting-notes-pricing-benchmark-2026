@@ -1,28 +1,35 @@
 vendor,plan,monthly_usd,annual_usd,min_seats,max_seats,capture_mode,video_replay,mcp_api,hipaa_baa,partner_first_month_free,verified_date,source_url
-Granola,Basic,0.00,0.00,1,,Bot-free (device audio),false,false,false,false,2026-12-21,https://www.granola.ai/pricing
-Granola,Business,14.00,14.00,1,,Bot-free (device audio),false,true,false,true,2026-12-21,https://www.granola.ai/pricing
-Granola,Enterprise,,35.00,50,,Bot-free (device audio),false,true,false,false,2026-12-21,https://www.granola.ai/pricing
-Fireflies.ai,Free,0.00,0.00,1,,Bot / upload / desktop,false,true,false,false,2026-12-21,https://fireflies.ai/pricing
-Fireflies.ai,Pro,18.00,10.00,1,,Bot / video recording,true,true,false,false,2026-12-21,https://fireflies.ai/pricing
-Fireflies.ai,Business,29.00,19.00,1,,Bot / video recording,true,true,false,false,2026-12-21,https://fireflies.ai/pricing
-Fireflies.ai,Enterprise,,39.00,1,,Bot / video recording,true,true,true,false,2026-12-21,https://fireflies.ai/pricing
-Fathom,Free,0.00,0.00,1,,Bot or bot-free beta,true,false,false,false,2026-12-21,https://www.fathom.ai/pricing
-Fathom,Team,,15.00,2,,Bot or bot-free beta,true,true,true,false,2026-12-21,https://www.fathom.ai/pricing
-Fathom,Business,,25.00,2,,Bot or bot-free beta,true,true,true,false,2026-12-21,https://www.fathom.ai/pricing
-Fathom,Enterprise,,35.00,2,,Bot or bot-free beta,true,true,true,false,2026-12-21,https://www.fathom.ai/pricing
-Otter.ai,Basic,0.00,0.00,1,5,Meeting bot,false,true,false,false,2026-12-26,https://otter.ai/pricing
+Granola,Basic,0.0,0.0,1,,Bot-free (device audio),false,false,false,false,2026-12-21,https://www.granola.ai/pricing
+Granola,Business,14.0,14.0,1,,Bot-free (device audio),false,true,false,true,2026-12-21,https://www.granola.ai/pricing
+Granola,Enterprise,,35.0,50,,Bot-free (device audio),false,true,false,false,2026-12-21,https://www.granola.ai/pricing
+Fireflies.ai,Free,0.0,0.0,1,,Bot / upload / desktop,false,true,false,false,2026-12-21,https://fireflies.ai/pricing
+Fireflies.ai,Pro,18.0,10.0,1,,Bot / video recording,true,true,false,false,2026-12-21,https://fireflies.ai/pricing
+Fireflies.ai,Business,29.0,19.0,1,,Bot / video recording,true,true,false,false,2026-12-21,https://fireflies.ai/pricing
+Fireflies.ai,Enterprise,,39.0,1,,Bot / video recording,true,true,true,false,2026-12-21,https://fireflies.ai/pricing
+Fathom,Free,0.0,0.0,1,,Bot or bot-free beta,true,false,false,false,2026-12-21,https://www.fathom.ai/pricing
+Fathom,Team,,15.0,2,,Bot or bot-free beta,true,true,true,false,2026-12-21,https://www.fathom.ai/pricing
+Fathom,Business,,25.0,2,,Bot or bot-free beta,true,true,true,false,2026-12-21,https://www.fathom.ai/pricing
+Fathom,Enterprise,,35.0,2,,Bot or bot-free beta,true,true,true,false,2026-12-21,https://www.fathom.ai/pricing
+Otter.ai,Basic,0.0,0.0,1,5,Meeting bot,false,true,false,false,2026-12-26,https://otter.ai/pricing
 Otter.ai,Pro,16.99,8.33,1,5,Meeting bot,false,true,false,false,2026-12-26,https://otter.ai/pricing
-Otter.ai,Business,30.00,19.99,1,25,Meeting bot,false,true,false,false,2026-12-26,https://otter.ai/pricing
+Otter.ai,Business,30.0,19.99,1,25,Meeting bot,false,true,false,false,2026-12-26,https://otter.ai/pricing
 Otter.ai,Enterprise,,,1,,Meeting bot,true,true,true,false,2026-12-26,https://otter.ai/pricing
-Krisp,Free,0.00,0.00,1,,Desktop / noise cancel + bot,true,false,false,false,2026-12-26,https://krisp.ai/pricing/
-Krisp,Core,16.00,8.00,1,,Desktop / noise cancel + bot,true,true,false,false,2026-12-26,https://krisp.ai/pricing/
-Krisp,Advanced,30.00,15.00,1,,Desktop / noise cancel + bot,true,true,false,false,2026-12-26,https://krisp.ai/pricing/
+Krisp,Free,0.0,0.0,1,,Desktop / noise cancel + bot,true,false,false,false,2026-12-26,https://krisp.ai/pricing/
+Krisp,Core,16.0,8.0,1,,Desktop / noise cancel + bot,true,true,false,false,2026-12-26,https://krisp.ai/pricing/
+Krisp,Advanced,30.0,15.0,1,,Desktop / noise cancel + bot,true,true,false,false,2026-12-26,https://krisp.ai/pricing/
 Krisp,Enterprise,,,100,,Desktop / noise cancel + bot,true,true,true,false,2026-12-26,https://krisp.ai/pricing/
-Read AI,Free,0.00,0.00,1,,Meeting bot / desktop app,false,true,false,false,2026-12-27,https://www.read.ai/pricing
-Read AI,Pro,19.75,15.00,1,,Meeting bot / desktop app,false,true,false,false,2026-12-27,https://www.read.ai/pricing
-Read AI,Enterprise,29.75,22.50,1,,Meeting bot / desktop app,true,true,false,false,2026-12-27,https://www.read.ai/pricing
+Read AI,Free,0.0,0.0,1,,Meeting bot / desktop app,false,true,false,false,2026-12-27,https://www.read.ai/pricing
+Read AI,Pro,19.75,15.0,1,,Meeting bot / desktop app,false,true,false,false,2026-12-27,https://www.read.ai/pricing
+Read AI,Enterprise,29.75,22.5,1,,Meeting bot / desktop app,true,true,false,false,2026-12-27,https://www.read.ai/pricing
 Read AI,Enterprise+,39.75,29.75,5,,Meeting bot / desktop app,true,true,true,false,2026-12-27,https://www.read.ai/pricing
-Notta,Free,0.00,0.00,1,1,Meeting bot / web extension,false,false,false,false,2026-12-27,https://www.notta.ai/en/pricing
+Notta,Free,0.0,0.0,1,1,Meeting bot / web extension,false,false,false,false,2026-12-27,https://www.notta.ai/en/pricing
 Notta,Pro,13.49,8.17,1,1,Meeting bot / web extension,false,false,false,false,2026-12-27,https://www.notta.ai/en/pricing
 Notta,Business,27.99,16.67,1,50,Meeting bot / web extension,true,false,false,false,2026-12-27,https://www.notta.ai/en/pricing
 Notta,Enterprise,,,51,,Meeting bot / web extension,true,false,false,false,2026-12-27,https://www.notta.ai/en/pricing
+Fellow,Free,0.0,0.0,1,,Meeting bot / upload,true,false,false,false,2026-12-27,https://fellow.app/pricing/
+Fellow,Team,11.0,7.0,1,,Meeting bot / upload,true,true,false,false,2026-12-27,https://fellow.app/pricing/
+Fellow,Business,23.0,15.0,1,,Meeting bot / upload,true,true,false,false,2026-12-27,https://fellow.app/pricing/
+Fellow,Enterprise,,25.0,10,,Meeting bot / upload,true,true,false,false,2026-12-27,https://fellow.app/pricing/
+Grain,Free,0.0,0.0,1,1,Bot-free desktop + bot,true,true,false,false,2026-12-27,https://grain.com/pricing
+Grain,Pro,19.0,15.0,1,1,Bot-free desktop + bot,true,true,false,false,2026-12-27,https://grain.com/pricing
+Grain,Business,39.0,29.0,2,,Bot-free desktop + bot,true,true,false,false,2026-12-27,https://grain.com/pricing

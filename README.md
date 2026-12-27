@@ -1,6 +1,6 @@
 # AI Meeting Notes Pricing Benchmark (December 2026)
 
-Public, reproducible pricing dataset (27 verified plans) and zero-dependency Python calculator comparing **Granola**, **Fireflies.ai**, **Fathom**, **Otter.ai**, **Krisp**, **Read AI**, and **Notta** across team sizes, billing cycles, workspace caps, capture modes, MCP/API access, and HIPAA/BAA tiers.
+Public, reproducible pricing dataset (34 verified plans) and zero-dependency Python calculator comparing **Granola**, **Fireflies.ai**, **Fathom**, **Otter.ai**, **Krisp**, **Read AI**, **Notta**, **Fellow**, and **Grain** across team sizes, billing cycles, workspace caps, capture modes, MCP/API access, and HIPAA/BAA tiers.
 
 > **Disclosure:** Some links in this README are partner links. If you sign up through them, WindSeed may earn a referral fee or commission at no extra cost to you. Granola, Fireflies.ai, and Fathom were verified on official pricing pages on **2026-12-21**; Otter.ai and Krisp on **2026-12-26**; Read AI and Notta on **2026-12-27**.
 
@@ -80,3 +80,18 @@ Always confirm current pricing, billing cycles, taxes, formal BAA terms, and loc
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Fellow & Grain Addendum (Verified December 27, 2026)
+
+| Vendor | Plan | Monthly | Annual | Seat Rules | Key Limits & Features |
+| --- | --- | ---: | ---: | --- | --- |
+| **Fellow** | Free | `$0` | `$0` | Per user | **5 AI notes & 5 recordings lifetime/user** |
+| **Fellow** | Team | `$11` | `$7` | Per user | **10 AI notes & 10 recordings/user/mo**, Notion/Confluence, API |
+| **Fellow** | Business | `$23` | `$15` | Per user | Unlimited notes & recordings, Salesforce/HubSpot CRM, bot avatar, API |
+| **Fellow** | Enterprise | — | `$25` | **10-user min** | Domain control, SCIM, org analytics, AI CRM updates |
+| **Grain** | Free | `$0` | `$0` | 1 user | **45-min max/meeting**, 30-day history, bot-free desktop app, Basic MCP |
+| **Grain** | Pro | `$19` | `$15` | 1 user | 4-hr max/meeting, unlimited history, custom AI notes |
+| **Grain** | Business | `$39` | `$29` | **2-seat min** | 8-hr max/meeting, **Advanced MCP**, API/webhooks, Free Lite seats |
+
+- **10-seat worked guide:** [Granola vs Fellow vs Grain (2026)](https://windseed.app/blog/granola-vs-fellow-grain-2026-ai-meeting-notes-pricing) — Granola Business (`$1,540` Year 1 with 100% off first month) beats Fellow Business (`$1,800` ann / `$2,760` mo) and Grain Business (`$3,480` ann / `$4,680` mo).
+- **Sources:** [Fellow Pricing](https://fellow.app/pricing/) · [Grain Pricing](https://grain.com/pricing)
