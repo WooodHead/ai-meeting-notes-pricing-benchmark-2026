@@ -33,3 +33,10 @@ Fellow,Enterprise,,25.0,10,,Meeting bot / upload,true,true,false,false,2026-12-2
 Grain,Free,0.0,0.0,1,1,Bot-free desktop + bot,true,true,false,false,2026-12-27,https://grain.com/pricing
 Grain,Pro,19.0,15.0,1,1,Bot-free desktop + bot,true,true,false,false,2026-12-27,https://grain.com/pricing
 Grain,Business,39.0,29.0,2,,Bot-free desktop + bot,true,true,false,false,2026-12-27,https://grain.com/pricing
+tl;dv,Free,0.0,0.0,1,,Meeting bot / desktop,true,false,false,false,2026-12-27,https://tldv.io/pricing/
+tl;dv,Pro,29.0,18.0,1,,Meeting bot / desktop,true,true,false,false,2026-12-27,https://tldv.io/pricing/
+tl;dv,Business,39.0,29.0,1,,Meeting bot / desktop,true,true,false,false,2026-12-27,https://tldv.io/pricing/
+Tactiq,Free,0.0,0.0,1,1,Browser captions,false,false,false,false,2026-12-27,https://tactiq.io/pricing
+Tactiq,Pro,12.0,8.0,1,1,Browser captions,false,false,false,false,2026-12-27,https://tactiq.io/pricing
+Tactiq,Team,20.0,16.67,1,20,Browser captions,false,false,false,false,2026-12-27,https://tactiq.io/pricing
+Tactiq,Business,40.0,29.17,20,200,Browser captions,false,true,false,false,2026-12-27,https://tactiq.io/pricing
