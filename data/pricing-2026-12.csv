@@ -40,3 +40,10 @@ Tactiq,Free,0.0,0.0,1,1,Browser captions,false,false,false,false,2026-12-27,http
 Tactiq,Pro,12.0,8.0,1,1,Browser captions,false,false,false,false,2026-12-27,https://tactiq.io/pricing
 Tactiq,Team,20.0,16.67,1,20,Browser captions,false,false,false,false,2026-12-27,https://tactiq.io/pricing
 Tactiq,Business,40.0,29.17,20,200,Browser captions,false,true,false,false,2026-12-27,https://tactiq.io/pricing
+Avoma,Startup,29.0,19.0,1,25,Meeting bot / video,true,false,false,false,2026-12-27,https://www.avoma.com/pricing
+Avoma,Organization,39.0,29.0,1,100,Meeting bot / video,true,true,false,false,2026-12-27,https://www.avoma.com/pricing
+Avoma,Enterprise,,39.0,10,,Meeting bot / video,true,true,true,false,2026-12-27,https://www.avoma.com/pricing
+Circleback,Free,0.0,0.0,1,,Bot-free (desktop) or bot,true,true,false,false,2026-12-27,https://circleback.ai/pricing
+Circleback,Pro,18.0,15.0,1,,Bot-free (desktop) or bot,true,true,false,false,2026-12-27,https://circleback.ai/pricing
+Circleback,Business,29.0,25.0,1,,Bot-free (desktop) or bot,true,true,false,false,2026-12-27,https://circleback.ai/pricing
+Circleback,Enterprise,,35.0,1,,Bot-free (desktop) or bot,true,true,true,false,2026-12-27,https://circleback.ai/pricing

@@ -1,6 +1,6 @@
 # AI Meeting Notes Pricing Benchmark (December 2026)
 
-Public, reproducible pricing dataset (41 verified plans) and zero-dependency Python calculator comparing **Granola**, **Fireflies.ai**, **Fathom**, **Otter.ai**, **Krisp**, **Read AI**, **Notta**, **Fellow**, **Grain**, **tl;dv**, and **Tactiq** across team sizes, billing cycles, workspace caps, capture modes, MCP/API access, and HIPAA/BAA tiers.
+Public, reproducible pricing dataset (48 verified plans) and zero-dependency Python calculator comparing **Granola**, **Fireflies.ai**, **Fathom**, **Otter.ai**, **Krisp**, **Read AI**, **Notta**, **Fellow**, **Grain**, **tl;dv**, **Tactiq**, **Avoma**, and **Circleback** across team sizes, billing cycles, workspace caps, capture modes, MCP/API access, and HIPAA/BAA tiers.
 
 > **Disclosure:** Some links in this README are partner links. If you sign up through them, WindSeed may earn a referral fee or commission at no extra cost to you. Granola, Fireflies.ai, and Fathom were verified on official pricing pages on **2026-12-21**; Otter.ai and Krisp on **2026-12-26**; Read AI and Notta on **2026-12-27**.
 
@@ -110,3 +110,18 @@ MIT — see [LICENSE](LICENSE).
 
 - **10-seat worked guide:** [Granola vs tl;dv vs Tactiq (2026)](https://windseed.app/blog/granola-vs-tldv-tactiq-2026-ai-meeting-notes-pricing) — Granola Business (`$1,540` Year 1 with 100% off first month) beats tl;dv Pro (`$2,160` ann / `$3,480` mo), tl;dv Business (`$3,480` ann / `$4,680` mo), and Tactiq Team (`$2,000.40` ann / `$2,400` mo).
 - **Sources:** [tl;dv Pricing](https://tldv.io/pricing/) · [Tactiq Pricing](https://tactiq.io/pricing)
+
+## Avoma & Circleback Addendum (Verified December 27, 2026)
+
+| Vendor | Plan | Monthly | Annual | Seat Rules | Key Limits & Features |
+| --- | --- | ---: | ---: | --- | --- |
+| **Avoma** | Startup | `$29` | `$19` | Up to 25 recorders; **free viewers** | Video recording, 1:1 scheduler, CRM auto-save, dialer integration |
+| **Avoma** | Organization | `$39` | `$29` | Up to 100 recorders; **free viewers** | Custom AI topics, group/round-robin scheduler, API & webhooks |
+| **Avoma** | Enterprise | — | `$39` | **10-seat min**; **free viewers** | Annual only, SSO, DPAs, **HIPAA**; CI/RI add-ons extra (`$19–$29` ann) |
+| **Circleback** | Free | `$0` | `$0` | 2 teams | Bot-free desktop + Apple Watch + **API/MCP/CLI**, 30-day history |
+| **Circleback** | Pro | `$18` | `$15` | 5 teams | Unlimited history, 1-yr storage, Notion/HubSpot/Salesforce/Attio/webhooks |
+| **Circleback** | Business | `$29` | `$25` | Unlimited teams; **free viewers** | Admin/member roles, custom retention, 2-yr storage |
+| **Circleback** | Enterprise | — | `$35` | Volume discounts | Annual only, SSO/SCIM, **HIPAA**, unlimited storage, invoice/PO |
+
+- **10-seat worked guide:** [Granola vs Avoma vs Circleback (2026)](https://windseed.app/blog/granola-vs-avoma-circleback-2026-ai-meeting-notes-pricing) — Granola Business (`$1,540` Year 1 with 100% off first month) beats Circleback Pro (`$1,800` ann / `$2,160` mo), Avoma Startup (`$2,280` ann / `$3,480` mo), Circleback Business (`$3,000` ann / `$3,480` mo), and Avoma Organization (`$3,480` ann / `$4,680` mo).
+- **Sources:** [Avoma Pricing](https://www.avoma.com/pricing) · [Circleback Pricing](https://circleback.ai/pricing)
