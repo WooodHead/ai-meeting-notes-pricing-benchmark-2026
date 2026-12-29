@@ -47,3 +47,10 @@ Circleback,Free,0.0,0.0,1,,Bot-free (desktop) or bot,true,true,false,false,2026-
 Circleback,Pro,18.0,15.0,1,,Bot-free (desktop) or bot,true,true,false,false,2026-12-27,https://circleback.ai/pricing
 Circleback,Business,29.0,25.0,1,,Bot-free (desktop) or bot,true,true,false,false,2026-12-27,https://circleback.ai/pricing
 Circleback,Enterprise,,35.0,1,,Bot-free (desktop) or bot,true,true,true,false,2026-12-27,https://circleback.ai/pricing
+MeetGeek,Basic,0.0,0.0,1,,Bot-free (device/ext) or bot,false,true,false,false,2026-12-29,https://meetgeek.ai/pricing
+MeetGeek,Pro,15.99,9.99,1,,Bot-free (device/ext) or bot,false,true,false,false,2026-12-29,https://meetgeek.ai/pricing
+MeetGeek,Business,27.0,17.0,1,,Bot-free (device/ext) or bot,true,true,false,false,2026-12-29,https://meetgeek.ai/pricing
+MeetGeek,Enterprise,,,1,,Bot-free (device/ext) or bot,true,true,true,false,2026-12-29,https://meetgeek.ai/pricing
+Supernormal,Free,0.0,0.0,1,,Meeting notetaker / rooms,false,true,false,false,2026-12-29,https://www.supernormal.com/pricing
+Supernormal,Team,20.0,18.0,1,,Meeting notetaker / rooms,false,true,false,false,2026-12-29,https://www.supernormal.com/pricing
+Supernormal,Business,40.0,36.0,1,,Meeting notetaker / rooms,false,true,true,false,2026-12-29,https://www.supernormal.com/pricing

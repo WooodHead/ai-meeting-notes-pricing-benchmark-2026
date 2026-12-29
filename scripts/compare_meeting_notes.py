@@ -35,10 +35,13 @@ def compute_year1_cost(plan: dict, seats: int, billing: str, partner_offer: bool
             "note": "No public rate shown for this billing toggle / custom quote",
         }
     paid_months = 11 if (partner_offer and plan.get("partner_first_month_free")) else 12
-    monthly_total = rate * effective_seats
+    is_org_pool = plan.get("billing_unit", "seat") == "org_pool"
+    monthly_total = rate if is_org_pool else (rate * effective_seats)
     year1_total = monthly_total * paid_months
     note = ""
-    if effective_seats > seats:
+    if is_org_pool:
+        note = "Org credit pool (base 50 cr/mo, unlimited seats)"
+    elif effective_seats > seats:
         note = f"Min {plan['min_seats']} seats billed"
     if paid_months == 11:
         note = (note + "; " if note else "") + "11 paid mo (100% off 1st mo partner offer)"

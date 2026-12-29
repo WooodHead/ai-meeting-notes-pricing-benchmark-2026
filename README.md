@@ -1,6 +1,6 @@
 # AI Meeting Notes Pricing Benchmark (December 2026)
 
-Public, reproducible pricing dataset (48 verified plans) and zero-dependency Python calculator comparing **Granola**, **Fireflies.ai**, **Fathom**, **Otter.ai**, **Krisp**, **Read AI**, **Notta**, **Fellow**, **Grain**, **tl;dv**, **Tactiq**, **Avoma**, and **Circleback** across team sizes, billing cycles, workspace caps, capture modes, MCP/API access, and HIPAA/BAA tiers.
+Public, reproducible pricing dataset (55 verified plans) and zero-dependency Python calculator comparing **Granola**, **Fireflies.ai**, **Fathom**, **Otter.ai**, **Krisp**, **Read AI**, **Notta**, **Fellow**, **Grain**, **tl;dv**, **Tactiq**, **Avoma**, **Circleback**, **MeetGeek**, and **Supernormal** across team sizes, billing cycles, workspace caps, capture modes, MCP/API access, and HIPAA/BAA tiers.
 
 > **Disclosure:** Some links in this README are partner links. If you sign up through them, WindSeed may earn a referral fee or commission at no extra cost to you. Granola, Fireflies.ai, and Fathom were verified on official pricing pages on **2026-12-21**; Otter.ai and Krisp on **2026-12-26**; Read AI and Notta on **2026-12-27**.
 
@@ -125,3 +125,18 @@ MIT — see [LICENSE](LICENSE).
 
 - **10-seat worked guide:** [Granola vs Avoma vs Circleback (2026)](https://windseed.app/blog/granola-vs-avoma-circleback-2026-ai-meeting-notes-pricing) — Granola Business (`$1,540` Year 1 with 100% off first month) beats Circleback Pro (`$1,800` ann / `$2,160` mo), Avoma Startup (`$2,280` ann / `$3,480` mo), Circleback Business (`$3,000` ann / `$3,480` mo), and Avoma Organization (`$3,480` ann / `$4,680` mo).
 - **Sources:** [Avoma Pricing](https://www.avoma.com/pricing) · [Circleback Pricing](https://circleback.ai/pricing)
+
+## MeetGeek & Supernormal Addendum (Verified December 29, 2026)
+
+| Vendor | Plan | Monthly | Annual | Billing Unit & Seat Rules | Key Limits & Features |
+| --- | --- | ---: | ---: | --- | --- |
+| **MeetGeek** | Basic | `$0` | `$0` | Per user | 3 hrs/mo (max 2 hrs/call), bot-free recording, 3-mo transcript, **API & MCP** |
+| **MeetGeek** | Pro | `$15.99` | `$9.99` | Per user | **20 hrs/mo** (`$0.50`/extra hr), 1-yr transcript, CRM sync, Zapier/Make/n8n |
+| **MeetGeek** | Business | `$27` | `$17` | Per user | Unlimited transcription, 12-mo **HD video storage**, team spaces, 14-day free trial |
+| **MeetGeek** | Enterprise | Custom | Custom | Custom | SSO/SCIM, zero/custom retention, **HIPAA BAA on annual plans** |
+| **Supernormal** | Free | `$0` | `$0` | Org credit pool | 5 daily / 15 monthly credits, unlimited rooms, connect Claude & ChatGPT |
+| **Supernormal** | Team | `$20` | `$18` | **Unlimited seats** (org pool) | Base **50 credits/mo** (selector up to 500), 2-yr rollover, remove badge |
+| **Supernormal** | Business | `$40` | `$36` | **Unlimited seats** (org pool) | Base **50 credits/mo**, SSO, audit logs, data retention; page shows HIPAA badge (confirm signed BAA) |
+
+- **10-seat worked guide:** [Granola vs MeetGeek vs Supernormal (2026)](https://windseed.app/blog/granola-vs-meetgeek-supernormal-2026-ai-meeting-notes-pricing) — Granola Business (`$1,540` Year 1 with 100% off first month) beats MeetGeek Business (`$2,040` ann / `$3,240` mo) and MeetGeek Pro monthly (`$1,918.80`); MeetGeek Pro annual (`$1,198.80`) is cheaper only if every seat stays under 20 hrs/mo. Supernormal's headline rates cover its base 50 cr/mo shared pool across unlimited seats.
+- **Sources:** [MeetGeek Pricing](https://meetgeek.ai/pricing) · [Supernormal Pricing](https://www.supernormal.com/pricing)
