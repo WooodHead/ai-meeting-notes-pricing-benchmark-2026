@@ -1,10 +1,12 @@
-# AI Meeting Notes Pricing Benchmark (December 2026)
+# AI Meeting Notes Pricing Benchmark (Updated January 2027)
 
 Public, reproducible pricing dataset (55 verified plans) and zero-dependency Python calculator comparing **Granola**, **Fireflies.ai**, **Fathom**, **Otter.ai**, **Krisp**, **Read AI**, **Notta**, **Fellow**, **Grain**, **tl;dv**, **Tactiq**, **Avoma**, **Circleback**, **MeetGeek**, and **Supernormal** across team sizes, billing cycles, workspace caps, capture modes, MCP/API access, and HIPAA/BAA tiers.
 
-> **Disclosure:** Some links in this README are partner links. If you sign up through them, WindSeed may earn a referral fee or commission at no extra cost to you. Granola, Fireflies.ai, and Fathom were verified on official pricing pages on **2026-12-21**; Otter.ai and Krisp on **2026-12-26**; Read AI and Notta on **2026-12-27**.
+> **Disclosure:** Some links in this README are partner links. If you sign up through them, WindSeed may earn a referral fee or commission at no extra cost to you. **Granola**, **Fireflies.ai**, **Fathom**, **Otter.ai**, and **Read AI** were re-verified live on **2027-01-01** (no list-price changes vs December 2026; Fathom monthly pricing `$19` Team / `$34` Business now explicitly shown). Krisp was verified on **2026-12-26**; Notta on **2026-12-27**; MeetGeek & Supernormal on **2026-12-29**.
+>
+> **Quick Try — Granola (bot-free AI meeting notes, partner link):** [Get 100% off your first month](https://windseed.app/go/granola?from=gh-meeting-bench-2027&surface=github&placement=readme_top) *(new users; check official checkout terms).*
 
-## Verified Pricing Snapshot (December 2026)
+## Verified Pricing Snapshot (January 2027)
 
 | Vendor | Plan | Monthly Billing | Annual Billing | Seat Limits | Capture Mode | Video Replay | MCP / API | HIPAA / BAA |
 | --- | --- | ---: | ---: | --- | --- | :---: | :---: | :---: |
@@ -16,8 +18,8 @@ Public, reproducible pricing dataset (55 verified plans) and zero-dependency Pyt
 | **Fireflies.ai** | Business | `$29` | `$19` | 1+ | Bot / video recording | Yes | Yes | No |
 | **Fireflies.ai** | Enterprise | Annual only | `$39` | 1+ | Bot / video recording | Yes | Yes | **Yes** |
 | **Fathom** | Free | `$0` | `$0` | 1+ | Bot or bot-free beta | Yes | No | No |
-| **Fathom** | Team | Annual shown | **`$15`** | 2+ | Bot or bot-free beta | Yes | Yes | **Yes (std BAA)** |
-| **Fathom** | Business | Annual shown | `$25` | 2+ | Bot or bot-free beta | Yes | Yes | **Yes (std BAA)** |
+| **Fathom** | Team | **`$19`** | **`$15`** | 2+ | Bot or bot-free beta | Yes | Yes | **Yes (std BAA)** |
+| **Fathom** | Business | **`$34`** | `$25` | 2+ | Bot or bot-free beta | Yes | Yes | **Yes (std BAA)** |
 | **Fathom** | Enterprise | Annual only | `$35` | 2+ | Bot or bot-free beta | Yes | Yes | **Yes (custom BAA)** |
 | **Otter.ai** | Basic | `$0` | `$0` | **Max 5** | Meeting bot | No | Yes | No |
 | **Otter.ai** | Pro | `$16.99` | **`$8.33`** | **Max 5** | Meeting bot | No | Yes | No |
@@ -36,7 +38,7 @@ Public, reproducible pricing dataset (55 verified plans) and zero-dependency Pyt
 | **Notta** | Business | `$27.99` | `$16.67` | **1–50** | Meeting bot / web ext | Yes | No | No |
 | **Notta** | Enterprise | Custom | Custom | **51+** | Meeting bot / web ext | Yes | No | No |
 
-*Note:* Otter.ai showed a seasonal `"2027 Head Start Sale: 40% off Pro annual and Business annual"` banner on 2026-12-26; Notta showed `"40% OFF"` promo badges on 2026-12-27 plus paid add-ons (Monolingual `$6` ann / `$10` mo, Bilingual `$9` ann / `$15` mo, Notta Brain Pro `$93.59/yr` / `$12.99/mo`). List rates are shown above. Confirm live promos, taxes, and recording consent laws directly at checkout.
+*Note:* On **2027-01-01**, Otter.ai still displayed its seasonal `"2027 Head Start Sale: 40% off Pro annual and Business annual"` banner; Notta showed `"40% OFF"` promo badges on 2026-12-27 plus paid add-ons (Monolingual `$6` ann / `$10` mo, Bilingual `$9` ann / `$15` mo, Notta Brain Pro `$93.59/yr` / `$12.99/mo`). List rates are shown above. Confirm live promos, taxes, and recording consent laws directly at checkout.
 
 ## Worked 10-Seat Year-1 Totals (List Rates)
 
@@ -67,12 +69,12 @@ python3 scripts/compare_meeting_notes.py --seats 5 --need-hipaa
 
 ## Sources & Verification Notes
 
-- [Granola Official Pricing](https://www.granola.ai/pricing) — verified 2026-12-21
-- [Fireflies.ai Official Pricing](https://fireflies.ai/pricing) — verified 2026-12-21
-- [Fathom Official Pricing](https://www.fathom.ai/pricing) — verified 2026-12-21
-- [Otter.ai Official Pricing](https://otter.ai/pricing) — verified 2026-12-26
+- [Granola Official Pricing](https://www.granola.ai/pricing) — re-verified **2027-01-01**
+- [Fireflies.ai Official Pricing](https://fireflies.ai/pricing) — re-verified **2027-01-01**
+- [Fathom Official Pricing](https://fathom.video/pricing) — re-verified **2027-01-01** (`$19` Team / `$34` Business monthly rates added)
+- [Otter.ai Official Pricing](https://otter.ai/pricing) — re-verified **2027-01-01**
 - [Krisp Official Pricing](https://krisp.ai/pricing/) — verified 2026-12-26
-- [Read AI Official Pricing](https://www.read.ai/pricing) — verified 2026-12-27
+- [Read AI Official Pricing](https://www.read.ai/plans-pricing) — re-verified **2027-01-01**
 - [Notta Official Pricing](https://www.notta.ai/en/pricing) — verified 2026-12-27
 
 Always confirm current pricing, billing cycles, taxes, formal BAA terms, and local one-party or two-party recording consent rules directly with each vendor before purchasing or recording calls.
